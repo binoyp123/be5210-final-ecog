@@ -4,7 +4,7 @@ Class competition from spring 2026: predict data glove finger movement from ECoG
 
 **What’s actually in this repo:** the dev notebook (`Final_Project.ipynb`), the submission-style inference notebook (`Final_Project_Submission.ipynb`), and our write-up (`Final Report.pdf`).
 
-**What’s not here on purpose:** the `.mat` training/leaderboard/test files and the trained weights (`submission_models.zip`, `saved_models/`, etc.). They’re huge and the course data shouldn’t really be floating around on the public internet. If you’re a recruiter or whatever and want to see weights or numbers, email me.
+**What’s not here on purpose:** the `.mat` training/leaderboard/test files and the trained weights. They’re large, and the course data isn’t meant to be redistributed publicly. Results and model details are in `Final Report.pdf`; I’m happy to share more on request.
 
 ## Running it
 
